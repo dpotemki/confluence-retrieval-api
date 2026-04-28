@@ -51,6 +51,14 @@ Recommended repository name:
 - локально поднятый Ollama
 - доступная SQLite БД или возможность выполнить ingestion
 
+Что нужно скачать и установить:
+
+- Ollama: https://ollama.com/download
+- embedding model `embeddinggemma:latest`: https://ollama.com/library/embeddinggemma:latest
+- chat model `qwen2.5:7b`: https://ollama.com/library/qwen2.5:7b
+
+После установки Ollama модели должны быть доступны локально под теми именами, которые указаны в секции `Ollama` в [appsettings.json](./appsettings.json).
+
 Основные режимы:
 
 - `dotnet run`
