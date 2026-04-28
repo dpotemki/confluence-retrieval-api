@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "canonical": "product-x",
+      "kind": "product",
+      "aliases": [
+        "product x",
+        "px",
+        "продукт икс"
+      ],
+      "relatedTerms": [
+        "model-a",
+        "model-b"
+      ]
+    },
+    {
+      "canonical": "model-a",
+      "kind": "model",
+      "aliases": [
+        "series a",
+        "a-line"
+      ],
+      "relatedTerms": [
+        "product-x"
+      ]
+    },
+    {
+      "canonical": "support-portal",
+      "kind": "service",
+      "aliases": [
+        "support portal",
+        "service desk",
+        "портал поддержки"
+      ],
+      "relatedTerms": [
+        "ticketing"
+      ]
+    }
+  ]
+}

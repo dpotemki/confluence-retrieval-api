@@ -1,0 +1,35 @@
+@ConfluenceRetrievalApi_HostAddress = http://localhost:5057
+
+GET {{ConfluenceRetrievalApi_HostAddress}}/api/health
+Accept: application/json
+
+###
+
+POST {{ConfluenceRetrievalApi_HostAddress}}/api/retrieval/search
+Content-Type: application/json
+
+{
+  "query": "статусы заявки smart pos",
+  "take": 5,
+  "useHybrid": true
+}
+
+###
+
+POST {{ConfluenceRetrievalApi_HostAddress}}/api/retrieval/answer
+Content-Type: application/json
+
+{
+  "query": "Как активировать POS-терминал?",
+  "take": 5,
+  "useHybrid": true
+}
+
+###
+
+POST {{ConfluenceRetrievalApi_HostAddress}}/api/admin/reindex
+Content-Type: application/json
+
+{}
+
+###
